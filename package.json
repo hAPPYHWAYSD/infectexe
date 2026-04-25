@@ -1,0 +1,24 @@
+{
+  "name": "virus-game",
+  "version": "0.1.0",
+  "description": "You are the virus",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "api": "node api-dev-server.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "setup-db": "node scripts/setup-db.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.1.0",
+    "bcryptjs": "^3.0.3",
+    "jsonwebtoken": "^9.0.3",
+    "phaser": "^3.88.2"
+  },
+  "devDependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2",
+    "vite": "^5.0.0"
+  }
+}

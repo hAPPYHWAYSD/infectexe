@@ -1,0 +1,20 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "installCommand": "npm install",
+  "framework": null,
+  "functions": {
+    "api/**/*.js": {
+      "runtime": "nodejs20.x"
+    }
+  },
+  "rewrites": [
+    { "source": "/api/auth/register",    "destination": "/api/auth/register" },
+    { "source": "/api/auth/login",       "destination": "/api/auth/login" },
+    { "source": "/api/game/save",        "destination": "/api/game/save" },
+    { "source": "/api/game/load",        "destination": "/api/game/load" },
+    { "source": "/api/game/leaderboard", "destination": "/api/game/leaderboard" },
+    { "source": "/api/game/profile",     "destination": "/api/game/profile" },
+    { "source": "/(.*)",                 "destination": "/index.html" }
+  ]
+}
